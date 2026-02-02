@@ -1,0 +1,4 @@
+__pycache__/
+ComfyUI/python/
+*.safetensors
+python/*
